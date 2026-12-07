@@ -1,0 +1,9 @@
+@font-face { font-family:"Lab Pixel JP"; src:url("fonts/DotGothic16-Regular.ttf") format("truetype"); font-style:normal; font-weight:400; font-display:swap; }
+/* Shared thumbnail v0.1 — provisional until visual approval */
+.lab-thumbnail { container-type:inline-size; width:100%; aspect-ratio:1280/670; background:#fff; color:#000; display:grid; place-items:center; box-sizing:border-box; }
+.lab-thumbnail__group { display:flex; align-items:center; justify-content:center; gap:3.4cqw; max-width:90%; }
+.lab-thumbnail__icon { width:9cqw; height:9cqw; flex:none; image-rendering:pixelated; }
+.lab-thumbnail__text { font-family: "Lab Pixel JP", monospace; font-size:3.2cqw; font-weight:400; letter-spacing:.08em; white-space:nowrap; line-height:1.4; }
+/* Font selection implemented locally; visual specification awaits owner approval. */
+
+.lab-thumbnail__text { font-synthesis:none; }

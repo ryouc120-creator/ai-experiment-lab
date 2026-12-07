@@ -1,0 +1,7 @@
+# Private design inputs and local evidence must remain outside this repository.
+local-reference/
+lab-design-kit/
+preview/
+.local/
+.DS_Store
+*.private.*
